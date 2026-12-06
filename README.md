@@ -2,5 +2,5 @@
 
 A small Python project used in the Git exam.
 
-Examinee: 
-Student ID: 
+Examinee: rezamohseni
+Student ID: 403644136
